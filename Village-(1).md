@@ -1,4 +1,4 @@
 <PRE>
 Sanji:
-I can't see people. . .
+I can't see people...
 </PRE>
