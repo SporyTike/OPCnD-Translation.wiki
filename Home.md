@@ -1,1 +1,1 @@
-Welcome to the OPCnD-Translation wiki!
+This wiki is a text translation for the Wonderswan game 'One Piece: Chopper no Daibouken'.
