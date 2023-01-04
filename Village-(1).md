@@ -19,7 +19,8 @@ Can it be? Is this island really uninhabited?
 </PRE>
 <PRE>
 Nami:
-Everything is overgrown with weeds... but the houses and the pond aren't ruined.
+Everything is overgrown with weeds...
+but the houses and the pond aren't ruined.
 </PRE>
 <PRE>
 Robin:
